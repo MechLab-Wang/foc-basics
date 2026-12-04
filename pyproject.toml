@@ -1,0 +1,15 @@
+[project]
+name = "foc-basics"
+version = "0.1.0"
+description = "永磁同步电机 FOC、SVPWM 与弱磁控制原理讲义及 Python 交互演示脚本"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "matplotlib>=3.7",
+    "pillow>=10.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
