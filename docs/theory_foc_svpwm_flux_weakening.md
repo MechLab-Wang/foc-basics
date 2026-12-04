@@ -841,6 +841,8 @@ flowchart LR
 
 ## 附录 C：Python 演示程序与图表索引
 
+配套教学脚本、完整源码与插图托管于开源仓库：**https://github.com/MechLab-Wang/foc-basics**。
+
 仓库 `scripts/` 目录提供了五份可直接运行的教学脚本，用数值计算与可视化动画把正文所有核心公式串联起来。图中标签统一使用英文，避免不同系统下 Matplotlib 缺少中文字体导致乱码；中文解释请对照正文对应图注。
 
 ### C.1 交互式主脚本（`scripts/foc_transforms_demo.py`）
